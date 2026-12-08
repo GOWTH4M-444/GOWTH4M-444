@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="274" viewBox="0 0 960 274" role="img" aria-label="Languages by number of repositories"><title>Languages by number of repositories</title><rect x=".75" y=".75" width="958.5" height="272.5" rx="14" fill="#0a0f24" stroke="#1b2350" stroke-width="1.5"/>
+<text x="32" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#f5c542" >PLANETS</text><text x="928" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8791c4">primary language of each original repository</text><circle cx="40" cy="79" r="7" fill="#4b8bbe"/>
+<text x="58" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#e8ecff">Python</text>
+<rect x="230" y="73" width="540" height="12" rx="6" fill="#121a3f"/><rect x="230" y="73" width="540" height="12" rx="6" fill="#4b8bbe"/>
+<text x="928" y="83" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8791c4">14 repos · 47%</text><circle cx="40" cy="117" r="7" fill="#3178c6"/>
+<text x="58" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#e8ecff">TypeScript</text>
+<rect x="230" y="111" width="540" height="12" rx="6" fill="#121a3f"/><rect x="230" y="111" width="309" height="12" rx="6" fill="#3178c6"/>
+<text x="928" y="121" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8791c4">8 repos · 27%</text><circle cx="40" cy="155" r="7" fill="#f1e05a"/>
+<text x="58" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#e8ecff">JavaScript</text>
+<rect x="230" y="149" width="540" height="12" rx="6" fill="#121a3f"/><rect x="230" y="149" width="154" height="12" rx="6" fill="#f1e05a"/>
+<text x="928" y="159" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8791c4">4 repos · 13%</text><circle cx="40" cy="193" r="7" fill="#e34c26"/>
+<text x="58" y="197" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#e8ecff">HTML</text>
+<rect x="230" y="187" width="540" height="12" rx="6" fill="#121a3f"/><rect x="230" y="187" width="77" height="12" rx="6" fill="#e34c26"/>
+<text x="928" y="197" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8791c4">2 repos · 7%</text><circle cx="40" cy="231" r="7" fill="#e8590c"/>
+<text x="58" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#e8ecff">Jupyter Notebook</text>
+<rect x="230" y="225" width="540" height="12" rx="6" fill="#121a3f"/><rect x="230" y="225" width="39" height="12" rx="6" fill="#e8590c"/>
+<text x="928" y="235" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8791c4">1 repo · 3%</text></svg>
