@@ -1,422 +1,440 @@
 {
  "login": "GOWTH4M-444",
  "name": "Gryphon Edge",
- "bio": "Data Science student passionate about Machine Learning, AI, and Data Analytics. I enjoy understanding ML algorithms, working with real-world datasets",
+ "bio": "Data Science student passionate about Machine Learning, AI, and Data Analytics.\r\nI enjoy understanding ML algorithms, working with real-world datasets ",
  "followers": 7,
- "repoCount": 41,
+ "repoCount": 43,
  "repos": [
   {
-   "name": "heart_disease_prediction",
+   "name": "GOWTH4M-444",
    "desc": null,
-   "lang": "Python",
-   "pushed": "2026-12-01",
-   "fork": false,
+   "lang": "JavaScript",
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-12-09",
+   "fork": false
+  },
+  {
+   "name": "image_detection_noFramework",
+   "desc": "Pure-NumPy CLIP ViT-B/32 + trainable multi-task object detector & live calculus inspector built without PyTorch or TensorFlow.",
+   "lang": "Python",
+   "stars": 0,
+   "forks": 0,
+   "pushed": "2026-12-08",
+   "fork": false
+  },
+  {
+   "name": "heart_disease_prediction",
+   "desc": "End-to-end Heart Disease Prediction & Clinical Analytics platform built on the UCI dataset using Pandas, PostgreSQL + SQLAlchemy, Logistic Regression, Random Forest, XGBoost, and a multipage Streamlit dashboard (83.7% accuracy, 0.8558 F1, 0.9173 ROC-AUC).",
+   "lang": "Python",
+   "stars": 0,
+   "forks": 0,
+   "pushed": "2026-12-01",
+   "fork": false
   },
   {
    "name": "lip_reading_model",
-   "desc": null,
+   "desc": "End-to-end silent video lip reading using a 3D CNN, 2-layer Bidirectional LSTM, and CTC loss evaluated strictly on unseen speakers (CER/WER), complete with MediaPipe mouth-ROI extraction, a FastAPI REST backend, and a Light/Dark Streamlit Studio.",
    "lang": "Python",
-   "pushed": "2026-11-30",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-30",
+   "fork": false
   },
   {
    "name": "Gravitas",
-   "desc": null,
+   "desc": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.",
    "lang": "Python",
-   "pushed": "2026-11-30",
-   "fork": true,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-30",
+   "fork": true
   },
   {
    "name": "rocket_landing_ai",
-   "desc": null,
+   "desc": "AstraLand is a 3D AI rocket-landing simulator where a PPO reinforcement-learning pilot lands a booster autonomously, a calibrated neural network ensemble predicts live safe-landing vs. crash probability from 40 physics features and 10-frame motion history, and a Physics Flight Director explains flight risks and crash post-mortems in real time.",
    "lang": "Python",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-11-29",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "sign_language_detection",
-   "desc": null,
+   "desc": "SignSense AI (WLASL100) is a real-time American Sign Language (ASL) word recognition system and interactive web app. Instead of classifying raw video pixels, it extracts 75 3D pose and hand landmarks per frame, builds a 530-D motion representation, and predicts 100 ASL signs using a BiGRU + Temporal Attention network alongside a Logistic Regression",
    "lang": "Python",
-   "pushed": "2026-11-28",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-28",
+   "fork": false
   },
   {
    "name": "brain_tumour_detection_UNET",
-   "desc": null,
+   "desc": "An end-to-end deep learning pipeline that segments lower-grade gliomas (brain tumors) pixel by pixel from multi-sequence MRI scans (Pre-contrast, FLAIR, Post-contrast) using a ResNet-34 U-Net, evaluated strictly on unseen patients at full 3D volume (0.7511 mean / 0.8269 median 3D Dice vs. 0.0111 baseline) and deployed as an interactive Gradio web ",
    "lang": "Python",
-   "pushed": "2026-11-27",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-27",
+   "fork": false
   },
   {
    "name": "deforestation_detection",
-   "desc": null,
+   "desc": " Sentinel-2 Deforestation Monitor is an interactive Streamlit dashboard for identifying canopy loss and visualizing deforestation trends. It supports live Google Earth Engine Sentinel-2 imagery or locally uploaded GeoTIFFs and model masks.",
    "lang": "Python",
-   "pushed": "2026-11-27",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-27",
+   "fork": false
   },
   {
    "name": "ecg_signal_detection",
-   "desc": null,
+   "desc": "ECG Arrhythmia Lab is a research-focused Python application that classifies individual heartbeats from the MIT-BIH Arrhythmia Database. It combines a 1D convolutional neural network with RR-interval timing features and provides a Streamlit dashboard for ECG exploration, rhythm analysis, model evaluation, and live prediction.",
    "lang": "Python",
-   "pushed": "2026-11-27",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-27",
+   "fork": false
   },
   {
    "name": "diagram-design",
-   "desc": null,
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
    "lang": "HTML",
-   "pushed": "2026-11-26",
-   "fork": true,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-26",
+   "fork": true
   },
   {
    "name": "claude-certification-guide",
-   "desc": null,
+   "desc": "Study guides for all Anthropic Claude certifications: CCA-F, CCDV-F, CCAO-F, and CCAR-P. Exam domains, comparison, study paths, free practice resources.",
    "lang": "HTML",
-   "pushed": "2026-11-26",
-   "fork": true,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-26",
+   "fork": true
   },
   {
    "name": "Movie_rec_sys_cf",
-   "desc": null,
+   "desc": "Movie_rec_sys_cf is an educational, interactive movie recommendation application built around collaborative filtering.",
    "lang": "JavaScript",
-   "pushed": "2026-11-20",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-20",
+   "fork": false
   },
   {
    "name": "leaf_buddy",
-   "desc": null,
+   "desc": "Leaf Buddy is an educational plant-health field guide that helps users classify garden leaves as healthy or affected by early blight, powdery mildew, or yellow rust. It combines an illustrated, child-friendly interface with a client-side image analysis demo and practical plant-care guidance.",
    "lang": "TypeScript",
-   "pushed": "2026-11-17",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-17",
+   "fork": false
   },
   {
    "name": "Onco_fusion",
-   "desc": null,
+   "desc": "OncoFusion is a TypeScript React app for multimodal cancer survival prediction and precision oncology analytics, combining clinical, genomic, and transcriptomic data into interactive benchmark and risk-visualization tools.",
    "lang": "TypeScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-11-15",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "space_anamoly_detection",
-   "desc": null,
+   "desc": "This project detects anomalies in NASA spacecraft telemetry, using an LSTM neural network that learns what normal sensor behavior looks like and flags moments when a reading departs from its prediction. It covers 82 channels from two missions, SMAP (a soil-moisture satellite) and MSL (the Curiosity rover). Results are scored at the event level",
    "lang": "Jupyter Notebook",
-   "pushed": "2026-11-15",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-15",
+   "fork": false
   },
   {
    "name": "Lunar-Landing-Site-Navigator-NEURON.",
-   "desc": null,
+   "desc": "Interactive R/Shiny app to compare lunar south pole landing sites and dates. Shows when the Sun and Earth are above the real LOLA terrain skyline, for power and direct-to-Earth communication. NASA Space Apps Challenge 2026, Team NEURON.",
    "lang": "JavaScript",
-   "pushed": "2026-11-15",
-   "fork": true,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-15",
+   "fork": true
   },
   {
    "name": "Manoj-project-",
    "desc": null,
    "lang": "Python",
-   "pushed": "2026-11-12",
-   "fork": false,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-12",
+   "fork": false
   },
   {
    "name": "Ares-Terrain-Lab-",
-   "desc": null,
+   "desc": "Ares Terrain Lab is a Mars rover mission-control and terrain-analysis app: it blends a cinematic 3D Mars showcase, semantic terrain classification, traversability scoring, and a playable rover drive experience. The repo is built around turning terrain images into hazard maps and DEM-style elevation data for rover planning and operator review.",
    "lang": "TypeScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-11-11",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "lca-langsmith-essentials",
-   "desc": null,
+   "desc": "LangChain Academy Course on LangSmith Essentials",
    "lang": "Python",
-   "pushed": "2026-11-11",
-   "fork": true,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2026-11-11",
+   "fork": true
   },
   {
    "name": "nav_pattern_analyt",
-   "desc": null,
+   "desc": "It is an Exploratory website navigation behavior from server logs, sessionized clickstreams, and conversion funnels. It presents a warm, desktop-style analytics dashboard that computes Markov transitions, PageRank-like centrality, session anomalies, and sequential path patterns, while also documenting a more elaborate PySpark/Delta Lake pipeline ",
    "lang": "TypeScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-11-09",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "Bayesian_network_metadata-",
-   "desc": null,
+   "desc": "it learns a Bayesian network from biomedical study metadata, then predicts or imputes missing fields like tissue, disease, organism, and platform using probability-based inference. It is designed for GEO-style metadata, where fields are strongly related.",
    "lang": "Python",
+   "stars": 2,
+   "forks": 0,
    "pushed": "2026-11-09",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "hydrosense_ml",
-   "desc": null,
+   "desc": "HydroSense ML is an interactive, browser-based workbench for exploring synthetic hydrophone sounds associated with dam conditions—normal background noise, fissure leaks, internal piping, and cavitation. It combines sound generation and visualization with educational-style classification and leak-localization demos",
    "lang": "TypeScript",
+   "stars": 2,
+   "forks": 0,
    "pushed": "2026-11-06",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "expoplanet_finder",
-   "desc": null,
+   "desc": "An educational web app for exploring NASA Kepler light curves and classifying transit-like signals as planet candidates or likely false positives. It pairs interactive charts and orbital visualizations with explanations aimed at students and beginner ML practitioners; it explicitly cautions that the results do not confirm a planet.",
    "lang": "TypeScript",
+   "stars": 2,
+   "forks": 0,
    "pushed": "2026-11-06",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "campus_nav",
-   "desc": null,
+   "desc": "MITS Campus Guide 🗺️🏫 An interactive, responsive campus navigation web application designed exclusively for the Madanapalle Institute of Technology & Science (MITS). This application helps students, faculty, and visitors seamlessly navigate the 26-acre campus with real-time GPS tracking, detailed building information, and category-based filtering",
    "lang": "Kotlin",
+   "stars": 2,
+   "forks": 0,
    "pushed": "2026-11-05",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "OmniRoute",
-   "desc": null,
+   "desc": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
    "lang": "TypeScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-11-03",
-   "fork": true,
-   "stars": 0,
-   "forks": 0
+   "fork": true
   },
   {
    "name": "awesome-free-llm-apis",
-   "desc": null,
+   "desc": "List of Permanent Free LLM API  (API Keys)",
    "lang": "JavaScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-11-03",
-   "fork": true,
-   "stars": 0,
-   "forks": 0
+   "fork": true
   },
   {
    "name": "craft-anything",
-   "desc": null,
+   "desc": "Craft Anything: understand how any software works, and craft your own.",
    "lang": "Rust",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-11-03",
-   "fork": true,
-   "stars": 0,
-   "forks": 0
+   "fork": true
   },
   {
    "name": "ECC",
-   "desc": null,
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "lang": "JavaScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-11-02",
-   "fork": true,
-   "stars": 0,
-   "forks": 0
+   "fork": true
   },
   {
    "name": "IBVAP",
-   "desc": null,
+   "desc": "AI-Based Intelligent Video Analytics Platform for Border Surveillance Built for Smart India Hackathon 2026 | Problem Statement SIH26187 | Ministry of Home Affairs / SSB",
    "lang": "Python",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-10-21",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "-trade_idea-generator",
-   "desc": null,
+   "desc": "Full-stack institutional trading terminal with FastAPI & TradingView charts. Features multi-asset live data, quant indicators (RSI, MACD, ATR, Bollinger), backtesting, and automated trade ideas (Claude AI / algorithmic fallback) with dynamic risk-reward & position sizing.",
    "lang": "JavaScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-10-14",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "python_devops_project",
-   "desc": null,
+   "desc": "DevOps Deployment Gate & Health Monitor is an automated, Python-powered reliability engineering tool designed to safeguard release pipelines.",
    "lang": "Python",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-10-12",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "rice-yield_forecasting",
-   "desc": null,
+   "desc": "AgriVision is an AI-powered geospatial analytics and satellite remote-sensing platform engineered for high-accuracy rice yield forecasting. By integrating MODIS/Sentinel-2 vegetation indices (NDVI, MNDVI) with climate variables, the system applies signal smoothing (Whittaker-Eilers filtering) and Gradient Boosted Machine Learning (XGBoost) ",
    "lang": "JavaScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-09-23",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "Earth-DP-and-NDVI",
-   "desc": null,
+   "desc": "TerraScope is an end-to-end Earth-Observation Data Platform and Vegetation Analytics Dashboard. It automatically ingests Sentinel-2 satellite product metadata from the Copernicus STAC API, cleans and transforms data using Pandas, stores records transactionally in a PostgreSQL database, computes NDVI (Normalized Difference Vegetation Index) ",
    "lang": "Python",
+   "stars": 2,
+   "forks": 0,
    "pushed": "2026-09-08",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "open-source-rover",
-   "desc": null,
+   "desc": "A build-it-yourself, 6-wheel rover based on the rovers on Mars!",
    "lang": "HTML",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-09-03",
-   "fork": true,
-   "stars": 0,
-   "forks": 0
+   "fork": true
   },
   {
    "name": "flood_detection-MNDVI",
-   "desc": null,
+   "desc": "Real-time satellite flood detection and disaster monitoring platform using Copernicus Sentinel-2 multi-spectral imagery, Xu MNDWI water extraction, live Open-Meteo rainfall telemetry, and public sector (hospitals & schools) proximity safety analysis",
    "lang": "Python",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-08-28",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "satellite-DE-Platform",
-   "desc": null,
+   "desc": "An end-to-end Satellite Data Engineering pipeline & dashboard tracking 20 satellites in real-time. Powered by Python, PostgreSQL, Flask, and Leaflet.js, utilizing SGP4 orbital mechanics and CelesTrak TLE data. Complete with automated ETL runs, data quality audits, and cloud deployment settings.",
    "lang": "Python",
+   "stars": 2,
+   "forks": 0,
    "pushed": "2026-08-14",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "campus_guide",
-   "desc": null,
+   "desc": "MITS Campus Guide 🗺️🏫 An interactive, responsive campus navigation web application designed exclusively for the Madanapalle Institute of Technology & Science (MITS). This application helps students, faculty, and visitors seamlessly navigate the 26-acre campus with real-time GPS tracking, detailed building information, and category-based filtering",
    "lang": "JavaScript",
+   "stars": 2,
+   "forks": 0,
    "pushed": "2026-07-31",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "sky__mart",
-   "desc": null,
+   "desc": "SkyMart – A modern Django e-commerce platform with authentication, product management, cart, payments, order tracking, and admin analytics.",
    "lang": "TypeScript",
+   "stars": 1,
+   "forks": 1,
    "pushed": "2026-07-22",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "soul_sync",
-   "desc": null,
+   "desc": "AI-powered holistic health platform for mental, physical, and spiritual well-being.",
    "lang": "TypeScript",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-07-01",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "Font-style",
-   "desc": null,
+   "desc": "Text Color & Font Style Changer A simple and interactive web application that allows users to customize text appearance by changing color and font style dynamically.",
    "lang": "HTML",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-06-10",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "calculator",
    "desc": null,
    "lang": "HTML",
+   "stars": 1,
+   "forks": 0,
    "pushed": "2026-06-05",
-   "fork": false,
-   "stars": 0,
-   "forks": 0
+   "fork": false
   },
   {
    "name": "STEAD",
-   "desc": null,
+   "desc": "STanford EArthquake Dataset (STEAD):A Global Data Set of Seismic Signals for AI",
    "lang": "Python",
-   "pushed": "2023-07-07",
-   "fork": true,
    "stars": 0,
-   "forks": 0
+   "forks": 0,
+   "pushed": "2023-07-07",
+   "fork": true
   }
  ],
  "pinned": [
   {
    "name": "hydrosense_ml",
+   "desc": "HydroSense ML is an interactive, browser-based workbench for exploring synthetic hydrophone sounds associated with dam conditions—normal background noise, fissure leaks, internal piping, and cavitation. It combines sound generation and visualization with educational-style classification and leak-localization demos",
    "lang": "TypeScript",
    "stars": 2,
-   "forks": 0,
-   "desc": "HydroSense ML is an interactive, browser-based workbench for exploring synthetic hydrophone sounds associated with dam conditions: normal background noise, fissure leaks, internal piping, and cavitation."
+   "forks": 0
   },
   {
    "name": "rice-yield_forecasting",
+   "desc": "AgriVision is an AI-powered geospatial analytics and satellite remote-sensing platform engineered for high-accuracy rice yield forecasting. By integrating MODIS/Sentinel-2 vegetation indices (NDVI, MNDVI) with climate variables, the system applies signal smoothing (Whittaker-Eilers filtering) and Gradient Boosted Machine Learning (XGBoost) ",
    "lang": "JavaScript",
    "stars": 1,
-   "forks": 0,
-   "desc": "AgriVision is an AI-powered geospatial analytics and satellite remote-sensing platform engineered for high-accuracy rice yield forecasting, using MODIS/Sentinel-2 vegetation indices."
+   "forks": 0
   },
   {
    "name": "Bayesian_network_metadata-",
+   "desc": "it learns a Bayesian network from biomedical study metadata, then predicts or imputes missing fields like tissue, disease, organism, and platform using probability-based inference. It is designed for GEO-style metadata, where fields are strongly related.",
    "lang": "Python",
    "stars": 2,
-   "forks": 0,
-   "desc": "It learns a Bayesian network from biomedical study metadata, then predicts or imputes missing fields like tissue, disease, organism, and platform using probability-based inference."
+   "forks": 0
   },
   {
    "name": "Onco_fusion",
+   "desc": "OncoFusion is a TypeScript React app for multimodal cancer survival prediction and precision oncology analytics, combining clinical, genomic, and transcriptomic data into interactive benchmark and risk-visualization tools.",
    "lang": "TypeScript",
    "stars": 1,
-   "forks": 0,
-   "desc": "OncoFusion is a TypeScript React app for multimodal cancer survival prediction and precision oncology analytics, combining clinical, genomic, and transcriptomic data."
+   "forks": 0
   },
   {
    "name": "brain_tumour_detection_UNET",
+   "desc": "An end-to-end deep learning pipeline that segments lower-grade gliomas (brain tumors) pixel by pixel from multi-sequence MRI scans (Pre-contrast, FLAIR, Post-contrast) using a ResNet-34 U-Net, evaluated strictly on unseen patients at full 3D volume (0.7511 mean / 0.8269 median 3D Dice vs. 0.0111 baseline) and deployed as an interactive Gradio web ",
    "lang": "Python",
    "stars": 0,
-   "forks": 0,
-   "desc": "An end-to-end deep learning pipeline that segments lower-grade gliomas pixel by pixel from multi-sequence MRI scans using a ResNet-34 U-Net."
+   "forks": 0
   },
   {
    "name": "rocket_landing_ai",
+   "desc": "AstraLand is a 3D AI rocket-landing simulator where a PPO reinforcement-learning pilot lands a booster autonomously, a calibrated neural network ensemble predicts live safe-landing vs. crash probability from 40 physics features and 10-frame motion history, and a Physics Flight Director explains flight risks and crash post-mortems in real time.",
    "lang": "Python",
    "stars": 1,
-   "forks": 0,
-   "desc": "AstraLand is a 3D AI rocket-landing simulator where a PPO reinforcement-learning pilot lands a booster autonomously."
+   "forks": 0
   }
  ],
  "days": [
@@ -1886,9 +1904,13 @@
   },
   {
    "date": "2026-12-08",
-   "count": 0
+   "count": 8
+  },
+  {
+   "date": "2026-12-09",
+   "count": 1
   }
  ],
- "total": 130,
- "fetched": "2026-12-08"
+ "total": 139,
+ "fetched": "2026-12-09"
 }
