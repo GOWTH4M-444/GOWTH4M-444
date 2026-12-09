@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # "Run workflow" button in the Actions tab
   push:
     branches: [main]
-    paths: ["scripts/**", "config.json", "assets/avatar.jpg"]
+    paths: ["scripts/**", "config.json", "assets/avatar.jpg", "assets/fonts/**"]
 
 permissions:
   contents: write
