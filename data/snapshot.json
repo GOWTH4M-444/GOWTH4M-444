@@ -3,22 +3,31 @@
  "name": "Gryphon Edge",
  "bio": "Data Science student passionate about Machine Learning, AI, and Data Analytics.\r\nI enjoy understanding ML algorithms, working with real-world datasets ",
  "followers": 7,
- "repoCount": 43,
+ "repoCount": 44,
  "repos": [
+  {
+   "name": "LUNARIS_MOON",
+   "desc": "Interactive R Shiny + Three.js lunar south-pole landing analyzer combining 80 m LOLA topography, 120 m Mazarico visibility, JPL SPICE DE421 ephemeris, and a 2×48 Torch skyline surrogate.",
+   "lang": "R",
+   "stars": 1,
+   "forks": 0,
+   "pushed": "2026-12-10",
+   "fork": false
+  },
   {
    "name": "GOWTH4M-444",
    "desc": null,
    "lang": "JavaScript",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-10",
    "fork": false
   },
   {
    "name": "image_detection_noFramework",
    "desc": "Pure-NumPy CLIP ViT-B/32 + trainable multi-task object detector & live calculus inspector built without PyTorch or TensorFlow.",
    "lang": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed": "2026-12-08",
    "fork": false
@@ -27,7 +36,7 @@
    "name": "heart_disease_prediction",
    "desc": "End-to-end Heart Disease Prediction & Clinical Analytics platform built on the UCI dataset using Pandas, PostgreSQL + SQLAlchemy, Logistic Regression, Random Forest, XGBoost, and a multipage Streamlit dashboard (83.7% accuracy, 0.8558 F1, 0.9173 ROC-AUC).",
    "lang": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed": "2026-12-01",
    "fork": false
@@ -36,7 +45,7 @@
    "name": "lip_reading_model",
    "desc": "End-to-end silent video lip reading using a 3D CNN, 2-layer Bidirectional LSTM, and CTC loss evaluated strictly on unseen speakers (CER/WER), complete with MediaPipe mouth-ROI extraction, a FastAPI REST backend, and a Light/Dark Streamlit Studio.",
    "lang": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed": "2026-11-30",
    "fork": false
@@ -45,7 +54,7 @@
    "name": "Gravitas",
    "desc": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.",
    "lang": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed": "2026-11-30",
    "fork": true
@@ -63,7 +72,7 @@
    "name": "sign_language_detection",
    "desc": "SignSense AI (WLASL100) is a real-time American Sign Language (ASL) word recognition system and interactive web app. Instead of classifying raw video pixels, it extracts 75 3D pose and hand landmarks per frame, builds a 530-D motion representation, and predicts 100 ASL signs using a BiGRU + Temporal Attention network alongside a Logistic Regression",
    "lang": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed": "2026-11-28",
    "fork": false
@@ -1912,9 +1921,9 @@
   },
   {
    "date": "2026-12-10",
-   "count": 0
+   "count": 2
   }
  ],
- "total": 139,
+ "total": 141,
  "fetched": "2026-12-10"
 }
