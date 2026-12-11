@@ -11,7 +11,7 @@
    "lang": "R",
    "stars": 1,
    "forks": 0,
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "fork": false
   },
   {
@@ -418,13 +418,6 @@
    "forks": 0
   },
   {
-   "name": "Bayesian_network_metadata-",
-   "desc": "it learns a Bayesian network from biomedical study metadata, then predicts or imputes missing fields like tissue, disease, organism, and platform using probability-based inference. It is designed for GEO-style metadata, where fields are strongly related.",
-   "lang": "Python",
-   "stars": 2,
-   "forks": 0
-  },
-  {
    "name": "Onco_fusion",
    "desc": "OncoFusion is a TypeScript React app for multimodal cancer survival prediction and precision oncology analytics, combining clinical, genomic, and transcriptomic data into interactive benchmark and risk-visualization tools.",
    "lang": "TypeScript",
@@ -442,6 +435,13 @@
    "name": "rocket_landing_ai",
    "desc": "AstraLand is a 3D AI rocket-landing simulator where a PPO reinforcement-learning pilot lands a booster autonomously, a calibrated neural network ensemble predicts live safe-landing vs. crash probability from 40 physics features and 10-frame motion history, and a Physics Flight Director explains flight risks and crash post-mortems in real time.",
    "lang": "Python",
+   "stars": 1,
+   "forks": 0
+  },
+  {
+   "name": "LUNARIS_MOON",
+   "desc": "Interactive R Shiny + Three.js lunar south-pole landing analyzer combining 80 m LOLA topography, 120 m Mazarico visibility, JPL SPICE DE421 ephemeris, and a 2×48 Torch skyline surrogate.",
+   "lang": "R",
    "stars": 1,
    "forks": 0
   }
@@ -1922,8 +1922,12 @@
   {
    "date": "2026-12-10",
    "count": 2
+  },
+  {
+   "date": "2026-12-11",
+   "count": 5
   }
  ],
- "total": 141,
- "fetched": "2026-12-10"
+ "total": 146,
+ "fetched": "2026-12-11"
 }
